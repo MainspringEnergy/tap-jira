@@ -1,5 +1,14 @@
 # Changelog
 
+## [v2.4.0]
+  * Adds `forced_replication_method` and `parent_tap_stream_id` as discoverable metadata [#120](https://github.com/singer-io/tap-jira/pull/120)
+## [v2.3.0]
+  * Change endpoint for `issues` Stream [#122](https://github.com/singer-io/tap-jira/pull/122)
+## [v2.2.1]
+  * Bump depedency versions for twistlock compliance [#118](https://github.com/singer-io/tap-jira/pull/118)
+
+## [v2.2.0]
+  * Updates to run on python 3.11.7 [#111](https://github.com/singer-io/tap-jira/pull/111)
 ## [v2.1.5]
   * Skipped the record for out of range date values [#87](https://github.com/singer-io/tap-jira/pull/87)
 ## [v2.1.4]
